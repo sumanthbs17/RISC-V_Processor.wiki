@@ -112,7 +112,7 @@ If we decode the above initialization which is in hexadecimal format to binary w
 If reset = 0 => based on PC value, 32-bit instruction code is output
 
 
-**Register File:**
+## Register File:
 
 
 ![image](https://github.com/Soujanyasalonkar/svv_codes/assets/109354926/7f70a0d4-c891-4953-a394-5bf7621e0d05)
@@ -259,18 +259,23 @@ https://www.edaplayground.com/x/bMBP
 ## output waveform 
 
 ### addition
-<img width="352" alt="Screenshot 2024-03-21 210036" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/410ae049-b80e-4a4e-8cd9-e7a0f12368cf">
+<img width="500" alt="Screenshot 2024-03-21 210036" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/410ae049-b80e-4a4e-8cd9-e7a0f12368cf">
 
 * adding 8 and 9 , getting result as 17.
 
 ###  Subtraction
 
-<img width="343" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/2f6662b5-041f-42bb-ad66-4ff965632c55">
+<img width="500" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/2f6662b5-041f-42bb-ad66-4ff965632c55">
 
 * Subtraction 25 with 24 , getting result as 1.
-### XOR Operation
-<img width="343" alt="Screenshot 2024-03-21 210409" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/d2f9c930-1337-4d37-adff-2c42a29ab588">
 
+### XOR Operation
+<img width="698" alt="Screenshot 2024-03-21 224811" src="https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/126808524/7b945c4f-7d40-4296-b8a5-07cdc0e0b3ba">
+
+
+### OR Operation
+
+![OR_Waveform](https://github.com/muneeb-mbytes/computerArchitectureCourse/assets/109358747/f39090f1-b39e-4346-902a-a9f3d5472033)
 
 
 
